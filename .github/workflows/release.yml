@@ -14,7 +14,7 @@ concurrency:
 jobs:
   bump:
     name: bump version and changelog
-    if: ${{ !startsWith(github.event.head_commit.message, 'chore(release):') }}
+    if: ${{ !startsWith(github.event.head_commit.message, 'bump:') }}
     runs-on: ubuntu-latest
     steps:
       # main's ruleset requires PRs; this deploy key is on its bypass list so the release commit can land
